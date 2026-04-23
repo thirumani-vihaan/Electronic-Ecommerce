@@ -1,4 +1,4 @@
-```markdown
+
 # Zenith: High-Fidelity Electronics Marketplace
 
 Zenith is a premium e-commerce platform designed for the luxury electronics sector. It features a high-contrast "Obsidian" aesthetic and leverages a sophisticated cloud-based architecture to manage a diverse inventory of high-value assets.
